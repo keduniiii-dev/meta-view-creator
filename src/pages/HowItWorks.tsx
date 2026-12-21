@@ -78,26 +78,24 @@ const HowItWorks = () => {
   return (
     <>
       <Helmet defer={false}>
-        <title>How it Works | Our Digital Twin Delivery Process | Twinblueprint</title>
+        <title>Digital Twin for Construction Project Planning | Twinblueprint</title>
         <meta
           name="description"
-          content="See how Twinblueprint turns project drawings, BIM and site data into digital twins through discovery, development, review and delivery."
+          content="See how our Digital Twin for construction project planning brings planning application visualisation and 3D visualisation for planning approval into a four-step workflow."
         />
         <link rel="canonical" href={`${BASE_URL}/how-it-works`} />
-        <meta property="og:title" content="How it Works | Twinblueprint" />
-        <meta property="og:description" content="Our four step Digital Twin delivery process - Discovery, Project Development, Review & Collaboration, Delivery & Support - built for construction, infrastructure and planning teams." />
+        <meta property="og:title" content="Digital Twin for Construction Project Planning | Twinblueprint" />
+        <meta property="og:description" content="Planning application visualisation and 3D visualisation for planning approval, delivered through our Digital Twin project workflow." />
         <meta property="og:url" content={`${BASE_URL}/how-it-works`} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="How it Works | Twinblueprint" />
-        <meta name="twitter:description" content="Our four step Digital Twin delivery process - Discovery, Project Development, Review & Collaboration, Delivery & Support - built for construction, infrastructure and planning teams." />
+        <meta name="twitter:title" content="Digital Twin for Construction Project Planning | Twinblueprint" />
+        <meta name="twitter:description" content="Planning application visualisation and 3D visualisation for planning approval, delivered through our Digital Twin project workflow." />
         <script type="application/ld+json">{JSON.stringify(WEBSITE_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(ORGANIZATION_SCHEMA)}</script>
-        <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Our Digital Twin Delivery Process", `${BASE_URL}/how-it-works`, "Our four step Digital Twin delivery process - Discovery, Project Development, Review & Collaboration, Delivery & Support - built for construction, infrastructure and planning teams."))}</script>
-      <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Our Digital Twin Delivery Process", 
-`${BASE_URL}/how-it-works`, "Our four step Digital Twin delivery process - Discovery, Project Development, Review & Collaboration, Delivery & Support - built for construction, infrastructure and planning teams."))}</script>
+        <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Digital Twin for Construction Project Planning", `${BASE_URL}/how-it-works`, "Planning application visualisation and 3D visualisation for planning approval, delivered through our Digital Twin project workflow."))}</script>
         <script type="application/ld+json">{JSON.stringify(getVideoObjectSchema({
           name: "How Twinblueprint works",
           description: "Watch how Twinblueprint's Digital Twin technology brings projects to life with hyperreal 3D experiences.",
@@ -120,7 +118,7 @@ const HowItWorks = () => {
                 How Our <span className="text-gradient">Digital Twin Process</span> Works
               </h1>
               <p className="text-hero-muted text-lg md:text-xl leading-relaxed">
-                A four step process built for construction, infrastructure and planning teams. We translate complex projects into Digital Twins that accelerate approvals and align every stakeholder.
+                A four-step process built for construction, infrastructure and planning teams. Our planning approval visualisation services combine planning application visualisation and 3D visualisation for planning approval with Digital Twin for construction project planning.
               </p>
             </motion.div>
           </div>

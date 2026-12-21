@@ -1,15 +1,15 @@
 # Twinblueprint
 
-> Twinblueprint helps organizations modernize operations through technology consulting, digital transformation, software development, AI solutions, and business automation. The company also provides Digital Twin, architectural visualisation, and immersive project visualisation for property, construction, infrastructure, and planning teams.
+> Twinblueprint provides Digital Twin services for construction, architectural visualisation, planning-ready project models, interactive property tours, and architectural animation for property, infrastructure, and planning teams.
 
 ## Public pages
 
-- [Home](https://www.twinblueprint.com/): Company overview and technology solutions.
+- [Home](https://www.twinblueprint.com/): Twinblueprint Digital Twin and architectural visualisation for development projects.
 - [Contact](https://www.twinblueprint.com/contact): Contact details and consultation enquiries.
-- [Services](https://www.twinblueprint.com/services): Technology consulting, digital transformation, Digital Twin, and visualisation services.
+- [Services](https://www.twinblueprint.com/services): Digital Twin services for construction, 3D architectural visualisation, property tours, and architectural animation.
 - [About](https://www.twinblueprint.com/about): Company background, mission, and team.
-- [Case Studies](https://www.twinblueprint.com/case-studies): Project examples and outcomes.
-- [How It Works](https://www.twinblueprint.com/how-it-works): The Digital Twin delivery process.
+- [Case Studies](https://www.twinblueprint.com/case-studies): Infrastructure, urban planning, and property development Digital Twin projects.
+- [How It Works](https://www.twinblueprint.com/how-it-works): Digital Twin project planning and planning application visualisation process.
 - [FAQ](https://www.twinblueprint.com/faq): Answers about services, deliverables, and project process.
 - [Blog](https://www.twinblueprint.com/blog): Public articles and insights.
 

@@ -20,7 +20,7 @@ const HeroSection = () => {
         className="max-w-xl"
       >
         <h1 className="text-4xl md:text-5xl lg:text-6xl leading-[1.1] tracking-tight text-hero-foreground text-balance">
-          Digital Twins and Architectural Visualisation for Development Projects
+          Twinblueprint Digital Twin and Architectural Visualisation for Development Projects
         </h1>
         <p className="mt-5 text-hero-muted text-base md:text-lg leading-relaxed text-pretty">
           Twinblueprint creates interactive Digital Twins, architectural visualisations and immersive property tours that help project teams explain designs, secure approvals and align stakeholders.

@@ -16,10 +16,10 @@ const Index = () => {
   return (
     <>
       <Helmet defer={false}>
-        <title>Digital Twin & Architectural Visualisation | Twinblueprint</title>
+        <title>Twinblueprint Digital Twin &amp; Architectural Visualisation</title>
         <meta
           name="description"
-          content="Twinblueprint creates interactive Digital Twins, architectural visualisations and immersive property tours for construction, infrastructure and planning teams."
+          content="Twinblueprint architectural visualisation and Digital Twin services for construction, infrastructure and property development teams."
         />
         <link rel="canonical" href={`${BASE_URL}/`} />
         <meta property="og:title" content="Digital Twin & Architectural Visualisation | Twinblueprint" />
