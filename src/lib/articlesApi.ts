@@ -88,8 +88,13 @@ export function calculateReadTime(content: string): string {
   return `${minutes} min read`;
 }
 
-export function getArticleModifiedDate(article: Article): string {
-  return article.modified_at || article.published_at || "";
+export function getArticleModifiedDate(publishedAt: string, updatedAt?: string): string | undefined {
+  if (!updatedAt) return undefined;
+  const publishedTimestamp = Date.parse(publishedAt);
+  const updatedTimestamp = Date.parse(updatedAt);
+  return Number.isFinite(publishedTimestamp) && Number.isFinite(updatedTimestamp) && updatedTimestamp > publishedTimestamp
+    ? updatedAt
+    : undefined;
 }
 
 export function getArticleExcerpt(content: string, maxLength = 140): string {

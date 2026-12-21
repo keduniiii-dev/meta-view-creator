@@ -16,27 +16,27 @@ const Index = () => {
   return (
     <>
       <Helmet defer={false}>
-        <title>Technology Solutions & Digital Transformation | Twinblueprint</title>
+        <title>Digital Twin & Architectural Visualisation | Twinblueprint</title>
         <meta
           name="description"
-          content="Twinblueprint provides technology consulting, digital transformation, software development, AI solutions and business automation services for organizations worldwide."
+          content="Twinblueprint creates interactive Digital Twins, architectural visualisations and immersive property tours for construction, infrastructure and planning teams."
         />
         <link rel="canonical" href={`${BASE_URL}/`} />
-        <meta property="og:title" content="Technology Solutions & Digital Transformation | Twinblueprint" />
+        <meta property="og:title" content="Digital Twin & Architectural Visualisation | Twinblueprint" />
         <meta
           property="og:description"
-          content="Technology consulting and digital transformation services that help organizations modernize operations, improve efficiency and drive sustainable growth."
+          content="Interactive Digital Twins and architectural visualisation that help project teams explain designs, secure approvals and align stakeholders."
         />
         <meta property="og:url" content={`${BASE_URL}/`} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Technology Solutions & Digital Transformation | Twinblueprint" />
-        <meta name="twitter:description" content="Technology consulting and digital transformation services that help organizations modernize operations, improve efficiency and drive sustainable growth." />
+        <meta name="twitter:title" content="Digital Twin & Architectural Visualisation | Twinblueprint" />
+        <meta name="twitter:description" content="Interactive Digital Twins and architectural visualisation for construction, infrastructure and planning teams." />
         <script type="application/ld+json">{JSON.stringify(WEBSITE_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(ORGANIZATION_SCHEMA)}</script>
-        <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Technology Consulting and Digital Transformation for Global Organizations", `${BASE_URL}/`, "Twinblueprint provides technology consulting, digital transformation, software development, AI solutions and business automation services for organizations worldwide."))}</script>
+        <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Digital Twin and Architectural Visualisation", `${BASE_URL}/`, "Interactive Digital Twins and architectural visualisation for construction, infrastructure and planning teams."))}</script>
         <script type="application/ld+json">{JSON.stringify(getVideoObjectSchema({
           name: "Twinblueprint case studies video",
           description: "Measurable outcomes on live development and infrastructure projects with Digital Twin and immersive visualisation.",
