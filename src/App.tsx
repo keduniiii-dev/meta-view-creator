@@ -1,6 +1,6 @@
 import { Suspense, lazy } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -51,16 +51,18 @@ const GlobalMetadata = () => {
   return shouldIndexRoute(pathname) ? null : <Helmet defer={false}><meta name="robots" content="noindex, nofollow, noarchive" /></Helmet>;
 };
 
-const queryClient = new QueryClient();
+export const queryClient = new QueryClient();
 const routeLoader = (
   <div className="flex min-h-[40vh] items-center justify-center bg-background">
     <div className="text-sm text-muted-foreground">Loading…</div>
   </div>
 );
 
+const Router = typeof window === "undefined" ? MemoryRouter : BrowserRouter;
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
-    <AuthProvider><TooltipProvider><Toaster /><Sonner /><BrowserRouter>
+    <AuthProvider><TooltipProvider><Toaster /><Sonner /><Router initialEntries={typeof window === "undefined" ? [(globalThis as any).__PRERENDER_PATH__ || "/"] : undefined}>
       <Suspense fallback={routeLoader}>
         <Routes>
           {!isCrmOnlyHost() && <>
@@ -79,7 +81,7 @@ const App = () => (
         </Routes>
       </Suspense>
       <GlobalMetadata /><GlobalFooter /><RouteTracker /><BookDemoDialog /><AnalyticsConsent />
-    </BrowserRouter></TooltipProvider></AuthProvider>
+    </Router></TooltipProvider></AuthProvider>
   </QueryClientProvider>
 );
 

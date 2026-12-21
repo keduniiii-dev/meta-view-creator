@@ -12,6 +12,7 @@ import { articlesApi, formatArticleDate, calculateReadTime, getArticleModifiedDa
 import { parseISO } from "date-fns";
 import { BASE_URL } from "@/lib/constants";
 import { ORGANIZATION_SCHEMA, WEBSITE_SCHEMA, getArticleSchema, getBreadcrumbSchema } from "@/lib/seo";
+import type { Article } from "@/lib/types";
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -130,7 +131,7 @@ if (isError || !article || !isArticleVisible(article)) {
           updatedAt: modifiedAt,
           url: articleUrl,
           category: article.category || "Insights",
-          tags: article.tags,
+          tags: article.tags ?? [],
         }))}</script>
         <script type="application/ld+json">{JSON.stringify(getBreadcrumbSchema(breadcrumbItems))}</script>
       </Helmet>
@@ -180,7 +181,7 @@ if (isError || !article || !isArticleVisible(article)) {
                   transition={{ duration: 0.7 }}
                   className="max-w-3xl"
                 >
-                  <h2 className="text-3xl md:text-5xl font-bold text-hero-foreground mb-6 leading-tight">{article.title}</h2>
+                  <h1 className="text-3xl md:text-5xl font-bold text-hero-foreground mb-6 leading-tight">{article.title}</h1>
                   <div className="flex flex-wrap gap-4 text-sm text-hero-muted">
                     <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> {formattedDate}</span>
                     {getArticleStatusLabel(article) && (

@@ -20,17 +20,17 @@ const HeroSection = () => {
         className="max-w-xl"
       >
         <h1 className="text-4xl md:text-5xl lg:text-6xl leading-[1.1] tracking-tight text-hero-foreground text-balance">
-          Technology Consulting and Digital Transformation for Global Organizations
+          Digital Twins and Architectural Visualisation for Development Projects
         </h1>
         <p className="mt-5 text-hero-muted text-base md:text-lg leading-relaxed text-pretty">
-          Twinblueprint helps businesses modernize operations with technology consulting, digital transformation, software development, AI solutions and business automation designed for measurable growth.
+          Twinblueprint creates interactive Digital Twins, architectural visualisations and immersive property tours that help project teams explain designs, secure approvals and align stakeholders.
         </p>
 
         <ul className="mt-6 space-y-2.5">
           {[
-            "Strategic technology consulting and digital roadmap planning",
-            "Digital transformation services that improve efficiency and agility",
-            "AI, automation and software delivery built for lasting business impact",
+            "Interactive Digital Twins for construction and infrastructure projects",
+            "Architectural visualisation that supports planning and approvals",
+            "Immersive property tours that bring proposed developments to life",
           ].map((item) => (
             <li key={item} className="flex items-start gap-3 text-hero-muted text-sm md:text-base">
               <span className="mt-2 h-2 w-2 rounded-full bg-primary shrink-0" />

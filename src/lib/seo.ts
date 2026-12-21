@@ -6,9 +6,9 @@ export const ORGANIZATION_SCHEMA = {
   "@id": `${BASE_URL}/#organization`,
   name: "Twinblueprint",
   url: `${BASE_URL}/`,
-  logo: `${BASE_URL}/logo.png`,
+  logo: `${BASE_URL}/favicon.png`,
   description:
-    "Global technology consultancy and business solutions company helping organizations modernize operations through digital transformation, software development, AI solutions and business automation.",
+    "Interactive Digital Twins and architectural visualisation for construction, infrastructure and planning teams.",
   areaServed: "Worldwide",
   sameAs: [
     "https://www.linkedin.com/company/twinblueprint",
@@ -77,7 +77,7 @@ export function getArticleSchema(article: {
       "@id": article.url,
     },
     articleSection: article.category,
-    keywords: article.tags.join(", "),
+    keywords: (article.tags ?? []).join(", "),
     inLanguage: "en",
   };
 }
