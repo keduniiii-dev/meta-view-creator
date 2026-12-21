@@ -11,7 +11,7 @@ const dist = path.resolve("dist");
 const serverRoutes = path.resolve("dist-server/entry-server.js");
 const baseDocument = fs.readFileSync(path.join(dist, "index.html"), "utf8");
 const xml = fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8");
-const routes = [...new Set([...xml.matchAll(/<loc>https:\/\/www\.twinblueprint\.com([^<]*)<\/loc>/g)].map((m) => decodeURIComponent(m[1] || "/")))];
+const routes = [...new Set([...xml.matchAll(/<loc>https:\/\/(?:www\.)?twinblueprint\.com([^<]*)<\/loc>/g)].map((m) => decodeURIComponent(m[1] || "/")))];
 const excluded = /^\/(?:crm|dashboard|admin|login)(?:\/|$)/i;
 const apiBase = process.env.VITE_API_BASE_URL || process.env.VITE_API_URL || "https://twinblueprint-server.onrender.com/api";
 
