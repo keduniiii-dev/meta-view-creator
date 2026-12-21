@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { BASE_URL } from "@/lib/constants";
 
 interface SEOProps {
   title: string;
@@ -9,7 +10,7 @@ interface SEOProps {
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const SITE_URL = "https://meta-view-creator.lovable.app";
+const SITE_URL = BASE_URL;
 
 const SEO = ({ title, description, path = "/", image, type = "website", jsonLd }: SEOProps) => {
   const url = `${SITE_URL}${path}`;

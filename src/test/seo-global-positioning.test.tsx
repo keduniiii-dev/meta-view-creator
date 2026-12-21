@@ -9,11 +9,11 @@ describe("global SEO positioning", () => {
     const homepageSource = fs.readFileSync(path.resolve(__dirname, "../pages/Index.tsx"), "utf8");
 
     expect(BASE_URL).toBe("https://www.twinblueprint.com");
-    expect(homepageSource).toContain("Technology Solutions");
+    expect(homepageSource).toContain("Digital Twin & Architectural Visualisation");
     expect(homepageSource).not.toMatch(/Nigeria|Africa/i);
 
     const descriptionMatch = homepageSource.match(/name="description"[\s\S]*?content="([^"]+)"/m);
-    expect(descriptionMatch?.[1]).toContain("technology consulting");
+    expect(descriptionMatch?.[1]).toContain("interactive Digital Twins");
     expect(descriptionMatch?.[1]).not.toMatch(/Nigeria|Africa/i);
   });
 
