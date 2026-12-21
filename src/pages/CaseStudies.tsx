@@ -43,7 +43,7 @@ const audienceStudies = [
     imageAlt: "Public consultation event with residents reviewing a town centre master plan model",
     title: "Town Centre Master Plan Consultation Responses Tripled",
     outcome:
-      "A browser based Digital Twin with viewpoint comparisons and phasing toggles widened public participation and sped up officer assessment.",
+      "Stakeholder engagement visualisation through a browser-based Digital Twin widened public participation and sped up officer assessment.",
     metric: "3x consultation responses",
   },
   {
@@ -64,7 +64,7 @@ const specialties = [
   { icon: Train, image: csTransportHubs, imageAlt: "Modern metro station concourse with a train arriving at the platform", title: "Transport Hubs", description: "Metro stations, terminals and interchanges visualised as living, data rich digital twins." },
   { icon: Factory, image: csIndustrialParks, imageAlt: "Aerial view of a logistics and industrial park with warehouses and loading docks", title: "Industrial Parks", description: "Warehouse, logistics and tenant space planning with simulation led optimisation." },
   { icon: TreePine, image: csLifestyleEstates, imageAlt: "Aerial view of a golf and resort lifestyle estate with fairways and villas", title: "Lifestyle Estates", description: "Golf, residential and resort estates brought to life for investors, buyers and overseas markets." },
-  { icon: Landmark, image: csGovernment, imageAlt: "Civic government building exterior with a public square", title: "Government & Council", description: "Infrastructure and public sector projects accelerated through visual clarity and approvals." },
+  { icon: Landmark, image: csGovernment, imageAlt: "Civic government building exterior with a public square", title: "Government & Council", description: "An urban planning Digital Twin helps public teams compare proposals, explain infrastructure projects and support consultation." },
 ];
 
 const successStories = [
@@ -84,7 +84,7 @@ const successStories = [
     size: "29 Subways",
     duration: "10 Years",
     status: "Ongoing",
-    description: "An intelligent, fully explorable digital twin uniting an entire metro network into one cohesive, interactive experience bringing every station, tunnel and surrounding point of interest to life for smarter planning, proactive maintenance and public engagement.",
+    description: "A Digital Twin for infrastructure projects, with architectural visualisation for infrastructure projects, unites the metro network for planning, maintenance and public engagement.",
   },
   {
     title: "Foster's Farm",
@@ -102,7 +102,7 @@ const successStories = [
     size: "368 Villa Lofts across 5 phases",
     duration: "5 Years",
     status: "Ongoing",
-    description: "A multi country portfolio of six premium second home developments in unique destinations. The platform serves every stage funding, planning, sales, rentals and property management for a global audience.",
+    description: "An interactive Digital Twin for property development connects six premium second-home projects with funding, planning, sales, rentals and property management for a global audience.",
   },
   {
     title: "Mount Royal",
@@ -111,7 +111,7 @@ const successStories = [
     size: "600 Family Home Opportunities",
     duration: "3 Years",
     status: "Ongoing",
-    description: "A gated lifestyle estate where buyers can virtually fly to their chosen plot, toggle through home layouts and instantly see how a property maximises views, space and lifestyle accelerating the sales cycle across phases.",
+    description: "Immersive virtual tours for off-plan property sales let buyers fly to a chosen plot, compare home layouts and see how each property uses its views and space.",
   },
   {
     title: "AEHECA",
@@ -201,17 +201,17 @@ const CaseStudies = () => {
         />
         <link rel="canonical" href={`${BASE_URL}/case-studies`} />
         <meta property="og:title" content="Case Studies | Twinblueprint" />
-        <meta property="og:description" content="Real Digital Twin and immersive visualisation projects with measurable outcomes - faster planning approvals, aligned stakeholders and reduced delivery risk." />
+        <meta property="og:description" content="Digital Twin projects for infrastructure, urban planning and property development, with stakeholder engagement visualisation and immersive off-plan tours." />
         <meta property="og:url" content={`${BASE_URL}/case-studies`} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Case Studies | Twinblueprint" />
-        <meta name="twitter:description" content="Real Digital Twin and immersive visualisation projects with measurable outcomes - faster planning approvals, aligned stakeholders and reduced delivery risk." />
+        <meta name="twitter:description" content="Digital Twin projects for infrastructure, urban planning and property development, with stakeholder engagement visualisation and immersive off-plan tours." />
         <script type="application/ld+json">{JSON.stringify(WEBSITE_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(ORGANIZATION_SCHEMA)}</script>
-        <script type="application/ld+json">{JSON.stringify(getCollectionPageSchema("Digital Twin & Visualisation Case Studies", `${BASE_URL}/case-studies`, "Real Digital Twin and immersive visualisation projects with measurable outcomes."))}</script>
+        <script type="application/ld+json">{JSON.stringify(getCollectionPageSchema("Digital Twin & Visualisation Case Studies", `${BASE_URL}/case-studies`, "Digital Twin projects for infrastructure, urban planning and property development, with stakeholder engagement visualisation and immersive off-plan tours."))}</script>
       </Helmet>
       <Navbar />
       <main>
@@ -234,7 +234,7 @@ const CaseStudies = () => {
                 Digital Twin <span className="text-gradient">Case Studies</span>
               </h1>
               <p className="text-hero-muted text-lg md:text-xl leading-relaxed">
-                Real projects, real results. See how our digital twins have transformed approval timelines and stakeholder communication across the world.
+                Real projects, real results. Explore Digital Twin work for infrastructure projects, urban planning and property development, with visualisation that supports planning and stakeholder communication.
               </p>
             </motion.div>
           </div>

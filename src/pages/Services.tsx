@@ -21,51 +21,51 @@ import { ORGANIZATION_SCHEMA, WEBSITE_SCHEMA, getWebPageSchema } from "@/lib/seo
 const services = [
   {
     icon: FaChartLine,
-    title: "Technology Consulting",
+    title: "Digital Twin for Construction",
     image: svcArchVis,
-    imageAlt: "Technology consulting strategy session with stakeholders reviewing digital priorities and business systems",
-    description: "Strategic technology consulting that helps organizations align digital investments, operational priorities and transformation goals with measurable business outcomes.",
-    features: ["Technology roadmap planning", "Process and systems assessment", "Executive advisory support"],
+    imageAlt: "Construction project team reviewing a Digital Twin and architectural model",
+    description: "Our Digital Twin services provide construction Digital Twin solutions that connect BIM, site context and project information for planning and delivery decisions.",
+    features: ["Digital Twin visualisation", "BIM and site context", "Project planning support"],
   },
   {
     icon: FaUsers,
-    title: "Digital Transformation",
+    title: "Architectural Visualisation Services",
     image: svcDigitalTwin,
-    imageAlt: "Digital transformation initiatives unifying operations, workflows and stakeholder data across departments",
-    description: "Modern digital transformation services that improve how organizations deliver value through smarter workflows, better data and connected systems.",
-    features: ["Workflow modernization", "System integration", "Operational efficiency gains"],
+    imageAlt: "3D architectural visualisation of a proposed development for design and planning review",
+    description: "3D architectural visualisation and immersive architectural visualisation help teams communicate design intent, materials and context before construction.",
+    features: ["3D design visualisation", "Planning and design review", "Stakeholder presentations"],
   },
   {
     icon: FaCube,
-    title: "Software Development",
+    title: "3D Visualisation for Property Development",
     image: svcPlanningApproval,
-    imageAlt: "Custom software interface for business operations, dashboards and stakeholder workflows",
-    description: "Custom software development solutions designed to streamline operations, support decision-making and power digital growth across the enterprise.",
-    features: ["Custom platform development", "Business applications", "Scalable solution delivery"],
+    imageAlt: "3D visualisation of a property development showing its buildings, landscape and surroundings",
+    description: "3D visualisation for property development helps developers present proposed schemes to planning teams, investors, buyers and project partners.",
+    features: ["Development visualisations", "Context and phasing views", "Investor and buyer presentations"],
   },
   {
     icon: FaPaintBrush,
-    title: "AI Solutions",
+    title: "Interactive 3D Property Tours",
     image: svcInfrastructure,
-    imageAlt: "AI powered business workflow dashboard and intelligent automation interface",
-    description: "AI solutions that help organizations automate processes, unlock insights and build faster, more intelligent business operations.",
-    features: ["AI strategy and implementation", "Automation workflows", "Decision support systems"],
+    imageAlt: "Interactive virtual tour through a proposed residential property development",
+    description: "Interactive 3D property tours give buyers and stakeholders virtual property tours for developers, with 3D architectural walkthroughs of proposed spaces.",
+    features: ["Interactive web tours", "Off-plan buyer experiences", "Desktop, mobile and VR"],
   },
   {
     icon: FaShieldAlt,
-    title: "Business Automation",
+    title: "Digital Twin Visualisation",
     image: svcUrbanPlanning,
-    imageAlt: "Business automation dashboard optimizing repetitive operational and reporting tasks",
-    description: "Business automation services designed to reduce manual effort, improve consistency and free teams to focus on higher-value work.",
-    features: ["Workflow automation", "Reporting and alerting", "Operational scale and consistency"],
+    imageAlt: "Digital Twin visualisation combining a 3D development model and project information",
+    description: "Digital Twin visualisation combines architectural models, infrastructure context and project information in an interactive view for review and communication.",
+    features: ["Interactive project models", "Infrastructure and site context", "Collaborative review"],
   },
   {
     icon: FaUsers,
-    title: "Enterprise Technology Solutions",
+    title: "Architectural Animation Services",
     image: svcWalkthrough,
-    imageAlt: "Enterprise technology solution overview connecting business systems, data and teams across the organization",
-    description: "Enterprise technology solutions that unify platforms, improve visibility and support sustainable growth for organizations operating at scale.",
-    features: ["Enterprise architecture support", "Data and systems alignment", "Long-term technology enablement"],
+    imageAlt: "Architectural animation showing a proposed development and its surrounding context",
+    description: "Architectural animation services turn project models into clear moving sequences for design reviews, planning presentations and development launches.",
+    features: ["Development fly-throughs", "Planning presentations", "Project launch videos"],
   },
 ];
 
@@ -99,24 +99,24 @@ const Services = () => {
   return (
     <>
       <Helmet defer={false}>
-        <title>Technology Consulting & Digital Transformation Services | Twinblueprint</title>
+        <title>Digital Twin & Architectural Visualisation Services | Twinblueprint</title>
         <meta
           name="description"
-          content="Twinblueprint delivers technology consulting, digital transformation, software development, AI solutions and business automation services for organizations worldwide."
+          content="Twinblueprint provides Digital Twin services for construction, architectural visualisation, interactive property tours and planning-ready 3D project experiences."
         />
         <link rel="canonical" href={`${BASE_URL}/services`} />
-        <meta property="og:title" content="Technology Consulting & Digital Transformation Services | Twinblueprint" />
-        <meta property="og:description" content="Technology consulting, digital transformation, software development and AI solutions that help organizations modernize operations and improve business performance." />
+        <meta property="og:title" content="Digital Twin & Architectural Visualisation Services | Twinblueprint" />
+        <meta property="og:description" content="Digital Twin services for construction, architectural visualisation, interactive property tours and planning-ready 3D project experiences." />
         <meta property="og:url" content={`${BASE_URL}/services`} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:image" content={`${BASE_URL}/og-image.jpg`} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Technology Consulting & Digital Transformation Services | Twinblueprint" />
-        <meta name="twitter:description" content="Technology consulting, digital transformation, software development and AI solutions that help organizations modernize operations and improve business performance." />
+        <meta name="twitter:title" content="Digital Twin & Architectural Visualisation Services | Twinblueprint" />
+        <meta name="twitter:description" content="Digital Twin services for construction, architectural visualisation, interactive property tours and planning-ready 3D project experiences." />
         <script type="application/ld+json">{JSON.stringify(WEBSITE_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(ORGANIZATION_SCHEMA)}</script>
-        <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Technology Consulting & Digital Transformation Services", `${BASE_URL}/services`, "Technology consulting, digital transformation, software development and AI solutions for global businesses."))}</script>
+        <script type="application/ld+json">{JSON.stringify(getWebPageSchema("Digital Twin and Architectural Visualisation Services", `${BASE_URL}/services`, "Digital Twin services for construction, architectural visualisation and interactive property tours."))}</script>
       </Helmet>
       <Navbar />
       <main>
@@ -130,10 +130,10 @@ const Services = () => {
               className="max-w-3xl mx-auto text-center"
             >
               <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight text-hero-foreground mb-6">
-                Technology consulting and <span className="text-gradient">digital transformation services</span>
+                Digital Twin and <span className="text-gradient">architectural visualisation services</span>
               </h1>
               <p className="text-hero-muted text-lg md:text-xl leading-relaxed">
-                Twinblueprint helps organizations modernize operations, improve systems and deliver measurable business value through technology consulting, software delivery, AI solutions and automation.
+                We create Digital Twin solutions for construction, 3D architectural visualisation and immersive project experiences for property, infrastructure and planning teams.
               </p>
             </motion.div>
           </div>
